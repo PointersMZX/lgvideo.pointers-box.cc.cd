@@ -4,7 +4,7 @@ published: 2026-10-25
 category: "甘露影视 v1.1.0"
 tags:
   - A
-pinned: true
+pinned: false
 comment: false
 description: "甘露影视 v1.1.0 正式发布"
 draft: false
